@@ -10,19 +10,19 @@ class Lendle < Formula
     depends_on arch: :arm64
     depends_on macos: :sonoma
     on_arm do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.3/lendle-macos-arm64.tar.gz"
-      sha256 "c8fc8c450b0d1faf99f23590ab189beb6a8e77a41f2fa490c1f37b9fc2beab2f"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.4/lendle-macos-arm64.tar.gz"
+      sha256 "ec9800d991e90c59e02c6842cccafd34ca3883ea6070c3206d7a98c08bc9ada1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.3/lendle-linux-amd64.tar.gz"
-      sha256 "3677cc29fef0719a89468f48d9377f592ac773d5dba5fb03ff2f0daa81ef77c2"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.4/lendle-linux-amd64.tar.gz"
+      sha256 "53c7543a9549db6faedce32819df7f748ddf18b97981405984f0c7eeb1eec3ba"
     end
     on_arm do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.3/lendle-linux-arm64.tar.gz"
-      sha256 "ad773274cc99448f017239a956c169b6adc7eb1244eab124475c1d9b359a5188"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.4/lendle-linux-arm64.tar.gz"
+      sha256 "588170202c17275e262c0a459fbd7db26574b5bee03468dfb450341763c13f82"
     end
   end
 
