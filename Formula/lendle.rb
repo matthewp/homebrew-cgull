@@ -4,7 +4,6 @@
 class Lendle < Formula
   desc "Borrow checker for C"
   homepage "https://lendle.cgull.org"
-  version "0.1.3"
   license "BSD-3-Clause"
 
   on_macos do
