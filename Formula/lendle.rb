@@ -4,26 +4,26 @@
 class Lendle < Formula
   desc "Borrow checker for C"
   homepage "https://lendle.cgull.org"
-  version "0.1.2"
+  version "0.1.3"
   license "BSD-3-Clause"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sonoma
     on_arm do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.2/lendle-macos-arm64.tar.gz"
-      sha256 "96a289d5930af2e804e654a04c754d57536b3f466ffa8281398f50e05746da63"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.3/lendle-macos-arm64.tar.gz"
+      sha256 "c8fc8c450b0d1faf99f23590ab189beb6a8e77a41f2fa490c1f37b9fc2beab2f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.2/lendle-linux-amd64.tar.gz"
-      sha256 "aac21114c7ba4962dd5044894b215fff0b3ff23f864602c48c9d59f129ee19d4"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.3/lendle-linux-amd64.tar.gz"
+      sha256 "3677cc29fef0719a89468f48d9377f592ac773d5dba5fb03ff2f0daa81ef77c2"
     end
     on_arm do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.2/lendle-linux-arm64.tar.gz"
-      sha256 "9745703eca763d1baf78275b0472c28887c150c169cd781a23443146d71e5b61"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.3/lendle-linux-arm64.tar.gz"
+      sha256 "ad773274cc99448f017239a956c169b6adc7eb1244eab124475c1d9b359a5188"
     end
   end
 
