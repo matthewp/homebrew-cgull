@@ -10,19 +10,19 @@ class Lendle < Formula
     depends_on arch: :arm64
     depends_on macos: :sonoma
     on_arm do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.4/lendle-macos-arm64.tar.gz"
-      sha256 "ec9800d991e90c59e02c6842cccafd34ca3883ea6070c3206d7a98c08bc9ada1"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.5/lendle-macos-arm64.tar.gz"
+      sha256 "8f87890f7e851277a8da516166d6f2dda5a1103c55eecc9d34f390ac00361379"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.4/lendle-linux-amd64.tar.gz"
-      sha256 "53c7543a9549db6faedce32819df7f748ddf18b97981405984f0c7eeb1eec3ba"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.5/lendle-linux-amd64.tar.gz"
+      sha256 "dc07830f39cd469df888510e537e38185dde38c1117a078d88a1cb11c557010d"
     end
     on_arm do
-      url "https://github.com/matthewp/lendle/releases/download/v0.1.4/lendle-linux-arm64.tar.gz"
-      sha256 "588170202c17275e262c0a459fbd7db26574b5bee03468dfb450341763c13f82"
+      url "https://github.com/matthewp/lendle/releases/download/v0.1.5/lendle-linux-arm64.tar.gz"
+      sha256 "efbe35cb24d2a50f33f432adb87dd7dc68e66080720b0954301605b93ddee217"
     end
   end
 
@@ -32,6 +32,7 @@ class Lendle < Formula
     libexec.install "bin", "lib"
     bin.install_symlink libexec/"bin/lendle"
     include.install "include/lendle.h"
+    man1.install "share/man/man1/lendle.1"
   end
 
   def caveats
@@ -65,7 +66,8 @@ class Lendle < Formula
         return 0;
       }
     C
-    assert_match "lendle #{version} ", shell_output("#{bin}/lendle --version")
+    assert_equal version.to_s, shell_output("#{bin}/lendle --version").chomp
+    assert_match "lendle --help", shell_output("#{bin}/lendle --nope 2>&1", 2)
     system bin/"lendle", "ok.c", "--", "-I#{include}"
     assert_match "double free of 'p'", shell_output("#{bin}/lendle twice.c 2>&1", 1)
   end
